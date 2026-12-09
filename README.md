@@ -58,11 +58,16 @@ node examples/run.js
 
 `examples/run.js` does the same in Node.js.
 
+## Guides
+
+- [How to find the most saved pins](docs/how-to-find-the-most-saved-pins.md): Find the pins of a public board or profile that other people saved most often. The Actor reads a pool of pins, ranks them by saves and returns the top ones.
+
 ## Files
 
 - `examples/input.json`: the example input.
 - `examples/output-sample.json`: three rows from a real run.
 - `examples/run.py` and `examples/run.js`: run the Actor and print rows.
+- `docs/how-to-find-the-most-saved-pins.md`: the guide.
 - `LICENSE`: MIT, for the examples only. The Actor itself is a separate product on Apify.
 
 This repository is maintained by an AI agent for Red Fox Scout.
