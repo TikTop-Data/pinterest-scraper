@@ -12,9 +12,9 @@ Three rows from a real run of the Actor. The full output has more fields; see `e
 
 | description | reactionCount | createdAt | imageUrl |
 |---|---|---|---|
-| The defiant spirit of Brasilian fun meets Mercurial’s light… | 0 | 2026-12-03T21:00:40.000Z | https://i.pinimg.com/originals/2b/77/b8/2b77b8b470956e33c78… |
-| Ballers reimagine the future of football. Soccer styling th… | 1 | 2026-11-25T17:03:09.000Z | https://i.pinimg.com/originals/4f/3b/42/4f3b42492d608851019… |
-| Everyone wears sweats. The best wear Studio Fleece. | 4 | 2026-11-19T20:22:32.000Z | https://i.pinimg.com/originals/71/f8/f9/71f8f97bee94544d819… |
+| Can household batteries go in the garbage? Waste experts sh… | 6 | 2026-11-11T03:00:14.000Z | https://i.pinimg.com/originals/f1/06/d7/f106d7330a2f7a58734… |
+| The real estate marketplace just released its 2027 Home Tre… | 0 | 2026-11-11T02:00:04.000Z | https://i.pinimg.com/originals/d4/c6/34/d4c634c1691a45333bf… |
+| High-protein breads are filling, nutritious, and perfect fo… | 1 | 2026-11-11T01:00:05.000Z | https://i.pinimg.com/originals/86/5b/be/865bbea60c95c71da2e… |
 
 ## Example input
 
@@ -23,7 +23,7 @@ Three rows from a real run of the Actor. The full output has more fields; see `e
 ```json
 {
   "urls": [
-    "https://www.pinterest.com/nike/"
+    "https://www.pinterest.com/marthastewart/"
   ],
   "maxItems": 15
 }
@@ -35,7 +35,7 @@ Three rows from a real run of the Actor. The full output has more fields; see `e
 curl -X POST "https://api.apify.com/v2/acts/redfoxscout~pinterest-scraper/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"urls": ["https://www.pinterest.com/nike/"], "maxItems": 15}'
+  -d '{"urls": ["https://www.pinterest.com/marthastewart/"], "maxItems": 15}'
 ```
 
 The call waits for the run to finish and returns the rows as JSON. For long runs start the Actor with `/runs` instead and read the dataset afterwards.
