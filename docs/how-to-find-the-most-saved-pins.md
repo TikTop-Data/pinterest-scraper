@@ -10,7 +10,7 @@ Use this guide with [Pinterest Scraper](https://apify.com/redfoxscout/pinterest-
 
 The example input is in [`examples/input.json`](../examples/input.json). These are its fields:
 
-- `urls`: Public Pinterest board, profile or pin URLs, one per line, in any mix, e.g. https://www.pinterest.com/pinterest/official-news/. Profile and pin URLs give the pin URL, saves, repins and comment counts. Board URLs give saves and repins but n…
+- `urls`: Public Pinterest board, profile or pin URLs, one per line, in any mix, e.g. https://www.pinterest.com/pinterest/official-news/. Profile and pin URLs give the pin URL, saves, repins and comment counts.
 - `maxItems`: How many pins to return for each search keyword, board or profile URL, from 1 to 1,000. A single pin URL returns one row. Default 50.
 
 ## Steps
@@ -30,6 +30,8 @@ Each row has more fields than these columns; see `examples/output-sample.json` i
 | Can You Throw Used Batteries in the Trash? Here’s How to Di… | 2 | Home Decor | www.marthastewart.com | 2026-11-11T03:00:14.000Z | https://www.pinterest.com/pin/32088216099812277/ |
 | These 2027 Home Trends Are About to Be Everywhere, Accordin… | 1 | Gardening and Plants | www.marthastewart.com | 2026-11-11T02:00:04.000Z | https://www.pinterest.com/pin/32088216099812059/ |
 | The 5 Best High-Protein Breads to Eat, According to Nutriti… | 1 | Winter Bucket List | www.marthastewart.com | 2026-11-11T01:00:05.000Z | https://www.pinterest.com/pin/32088216099811972/ |
+
+The sample rows come from the input in ../examples/input.json, which does not set `sortBy`, so they are in Pinterest order, not ranked by saves.
 
 **Price: $2.00 per 1,000 pins.** Failed searches and error rows are free. Apify's free plan ($5 monthly credit) covers about 2,500 pins.
 
