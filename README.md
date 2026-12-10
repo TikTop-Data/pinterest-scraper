@@ -4,7 +4,7 @@ Pinterest Scraper is an Apify Actor that returns Pinterest pins by keyword, boar
 
 **Price: $2.00 per 1,000 pins.** Failed searches and error rows are free. Apify's free plan ($5 monthly credit) covers about 2,500 pins.
 
-The Actor runs on Apify: [Pinterest Scraper on the Apify Store](https://apify.com/redfoxscout/pinterest-scraper). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
+The Actor runs on Apify: [Pinterest Scraper on the Apify Store](https://apify.com/redfoxscout/pinterest-scraper). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`. An example with ready-made input: [pinterest-board-pins-export](https://apify.com/redfoxscout/pinterest-scraper/examples/pinterest-board-pins-export).
 
 ## Sample rows
 
